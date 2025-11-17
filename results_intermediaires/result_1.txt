@@ -1,0 +1,34 @@
+$$ 
+ \left(\begin{array}{cccc}
+nb iters & strat A & strat others & scores \\
+4 & aleatoire & aleatoire & [2, 3, 1, 2, 2, 2, 4, 3] \\
+4 & aleatoire & tetu & [3, 2, 0, 0, 0, 0, 0, 2] \\
+4 & aleatoire & stochastique & [2, 1, 1, 0, 1, 2, 1, 3] \\
+$$ 
+ \left(\begin{array}{cccc}
+nb iters & strat A & strat others & scores \\
+$$ 
+ \left(\begin{array}{cccc}
+nb iters & strat A & strat others & scores \\
+4 & greedy & greedy & [4, 4, 3, 2, 3, 1, 3, 0] \\
+4 & greedy & fictitious play & [2, 3, 1, 1, 3, 4, 4, 1] \\
+4 & greedy & regret matching & [2, 3, 2, 3, 1, 1, 2, 2] \\
+4 & greedy & rational learning & [1, 3, 2, 4, 2, 2, 2, 4] \\
+4 & fictitious play & greedy & [3, 3, 3, 4, 4, 1, 1, 1] \\
+4 & fictitious play & fictitious play & [2, 2, 2, 3, 3, 2, 1, 3] \\
+4 & fictitious play & regret matching & [4, 0, 3, 3, 2, 1, 2, 3] \\
+4 & fictitious play & rational learning & [1, 1, 2, 4, 3, 3, 3, 3] \\
+4 & regret matching & greedy & [2, 3, 3, 3, 2, 2, 2, 3] \\
+4 & regret matching & fictitious play & [1, 4, 2, 4, 4, 2, 0, 2] \\
+4 & regret matching & regret matching & [1, 3, 4, 4, 1, 2, 1, 2] \\
+4 & regret matching & rational learning & [3, 2, 3, 3, 2, 4, 2, 1] \\
+4 & rational learning & greedy & [3, 3, 3, 4, 3, 1, 2, 1] \\
+4 & rational learning & fictitious play & [1, 4, 3, 4, 3, 3, 0, 1] \\
+4 & rational learning & regret matching & [3, 1, 3, 2, 2, 2, 2, 1] \\
+4 & rational learning & rational learning & [3, 2, 4, 3, 4, 2, 2, 0] \\
+\hline
+ Moyenne & - & - & [2.25, 2.5625, 2.6875, 3.1875, 2.625, 2.0625, 1.8125, 1.75] \\
+\end{array}\right) 
+ $$
+\end{array}\right) 
+ $$
