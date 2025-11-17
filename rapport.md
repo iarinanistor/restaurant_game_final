@@ -1,8 +1,8 @@
 # Rapport de projet
 
 ## Groupe
-* Elise Thomas 21234701
-* Iarina Nistor 21210925
+* Elise Thomas 
+* Iarina Nistor 
 
 ## Description des choix importants d'implémentation
 **Présentation du code**
